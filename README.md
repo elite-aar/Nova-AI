@@ -1,6 +1,2 @@
 # Nova-AI
-# Nova-AI
-# Nova-AI
-# Nova-AI
-# Nova-AI
-# Nova-AI
+Go to releases to get the APK
